@@ -2,7 +2,10 @@
 
 Official logo and brand files of **Bayoran™**.
 
-![Bayoran](logo/png/bayoran-logo-black.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo/png/bayoran-logo-white.png">
+  <img src="logo/png/bayoran-logo-black.png" alt="Bayoran" width="280">
+</picture>
 
 ## Contents
 
